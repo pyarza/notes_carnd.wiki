@@ -19,7 +19,7 @@ Curso de introduccion a python: [https://www.udacity.com/course/programming-foun
 - Tensorflow
 - Yolo (darknet). Muy rapida
 - Mezcla de darknet y tensorflow: [https://github.com/thtrieu/darkflow](https://github.com/thtrieu/darkflow)
-- Y una mezcla aun mas curiosa... su aplicacion al set de carreteras de udacity [https://github.com/y22ma/darkflow](https://github.com/y22ma/darkflow). Aqui un [https://www.youtube.com/watch?v=qrL7ko_ARb0](video) de los resultados de darkflow en el dataset de udacity
+- Y una mezcla aun mas curiosa... su aplicacion al set de carreteras de udacity [https://github.com/y22ma/darkflow](https://github.com/y22ma/darkflow). Aqui un [video](https://www.youtube.com/watch?v=qrL7ko_ARb0) de los resultados de darkflow en el dataset de udacity
 
 ## Suministradores de servicios de AI (Inteligencia artificial)
 
