@@ -1,5 +1,3 @@
-# Links
-
 ## Cosas por el camino
 
 **Introduccion a tensorflow (tiene buna pinta...)**
