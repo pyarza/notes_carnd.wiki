@@ -8,6 +8,8 @@ Son unos cuantas entradas (mas de 10)
 
 ## Cursos
 
+Otro intersante son las charlas de TED2017 (cosas varias de AI [presentacion del creador de YOLO] y Musk,...) y son 100USD
+
 Curso de DEEP LEARNING [https://www.udacity.com/course/deep-learning-nanodegree-foundation--nd101](https://www.udacity.com/course/deep-learning-nanodegree-foundation--nd101) suena atractivo
 
 Curso de introduccion a python: [https://www.udacity.com/course/programming-foundations-with-python--ud036](https://www.udacity.com/course/programming-foundations-with-python--ud036) deberia hacerlo una noche de estas
