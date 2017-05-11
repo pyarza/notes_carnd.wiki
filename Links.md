@@ -26,3 +26,8 @@ Otro intersante son las charlas de TED2017 (cosas varias de AI [presentacion del
 ## Suministradores de servicios de AI (Inteligencia artificial)
 
 [https://crowdai.com/](https://crowdai.com/) usados por udacity (creo) para generar su coleccion de imagenes etiquetadas de ejemplo
+
+
+## Liberia para coches autonomos
+
+[Autoware](https://github.com/CPFL/Autoware) tiene de todo para ROS incluyendo ladybug5 en ROS segun dice aqui:[google gorups de autoware](https://groups.google.com/forum/#!searchin/autoware/ladybug%7Csort:relevance/autoware/JVni3_aeG2A/6Uk_E4LsAAAJ)
